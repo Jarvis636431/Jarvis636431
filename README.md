@@ -57,15 +57,15 @@ have all been merged; the selection follows submission date, newest first.
 
 ### [agent-foundation](https://github.com/converge-ai-labs/agent-foundation) <sub>· converge-ai-labs</sub>
 
+- [Correct realtime image capability guidance](https://github.com/converge-ai-labs/agent-foundation/pull/1966) <sub>#1966</sub>
 - [Preserve short inputs during context recovery](https://github.com/converge-ai-labs/agent-foundation/pull/1809) <sub>#1809</sub>
 - [Cover model switch context recovery](https://github.com/converge-ai-labs/agent-foundation/pull/1705) <sub>#1705</sub>
 - [Cover backend-only App packaging](https://github.com/converge-ai-labs/agent-foundation/pull/1691) <sub>#1691</sub>
 - [Fix App authoring guide link](https://github.com/converge-ai-labs/agent-foundation/pull/1685) <sub>#1685</sub>
-- [Fix Service development guide link](https://github.com/converge-ai-labs/agent-foundation/pull/1683) <sub>#1683</sub>
 
-### [astryx](https://github.com/meta/astryx) <sub>· meta</sub>
+### [taro](https://github.com/NervJS/taro) <sub>· NervJS</sub>
 
-- [Distinguish contributor Node from the CLI minimum](https://github.com/meta/astryx/pull/12612) <sub>#12612</sub>
+- [Report actual Audio playback position](https://github.com/NervJS/taro/pull/19708) <sub>#19708</sub>
 
 [Explore all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJarvis636431+is%3Apublic+-user%3AJarvis636431)
 
