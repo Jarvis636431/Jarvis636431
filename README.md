@@ -57,11 +57,11 @@ have all been merged; the selection follows submission date, newest first.
 
 ### [agent-foundation](https://github.com/converge-ai-labs/agent-foundation) <sub>· converge-ai-labs</sub>
 
+- [Correlate execution traces with agents and revisions](https://github.com/converge-ai-labs/agent-foundation/pull/1975) <sub>#1975</sub>
+- [Filter finding analyses by root metadata](https://github.com/converge-ai-labs/agent-foundation/pull/1970) <sub>#1970</sub>
 - [Correct realtime image capability guidance](https://github.com/converge-ai-labs/agent-foundation/pull/1966) <sub>#1966</sub>
 - [Preserve short inputs during context recovery](https://github.com/converge-ai-labs/agent-foundation/pull/1809) <sub>#1809</sub>
 - [Cover model switch context recovery](https://github.com/converge-ai-labs/agent-foundation/pull/1705) <sub>#1705</sub>
-- [Cover backend-only App packaging](https://github.com/converge-ai-labs/agent-foundation/pull/1691) <sub>#1691</sub>
-- [Fix App authoring guide link](https://github.com/converge-ai-labs/agent-foundation/pull/1685) <sub>#1685</sub>
 
 ### [taro](https://github.com/NervJS/taro) <sub>· NervJS</sub>
 
