@@ -61,11 +61,11 @@ have all been merged; the selection follows submission date, newest first.
 - [Correlate execution traces with agents and revisions](https://github.com/converge-ai-labs/agent-foundation/pull/1975) <sub>#1975</sub>
 - [Filter finding analyses by root metadata](https://github.com/converge-ai-labs/agent-foundation/pull/1970) <sub>#1970</sub>
 - [Correct realtime image capability guidance](https://github.com/converge-ai-labs/agent-foundation/pull/1966) <sub>#1966</sub>
-- [Preserve short inputs during context recovery](https://github.com/converge-ai-labs/agent-foundation/pull/1809) <sub>#1809</sub>
 
 ### [taro](https://github.com/NervJS/taro) <sub>· NervJS</sub>
 
 - [Report actual Audio playback position](https://github.com/NervJS/taro/pull/19708) <sub>#19708</sub>
+- [Preserve zero in media query descriptors](https://github.com/NervJS/taro/pull/19704) <sub>#19704</sub>
 
 [Explore all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJarvis636431+is%3Apublic+-user%3AJarvis636431)
 
