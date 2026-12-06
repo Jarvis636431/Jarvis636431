@@ -57,6 +57,7 @@ have all been merged; the selection follows submission date, newest first.
 
 ### [agent-foundation](https://github.com/converge-ai-labs/agent-foundation) <sub>· converge-ai-labs</sub>
 
+- [Export accepted run labels as trace root attributes](https://github.com/converge-ai-labs/agent-foundation/pull/2155) <sub>#2155</sub>
 - [Filter trace queries by recorded agent identity](https://github.com/converge-ai-labs/agent-foundation/pull/2023) <sub>#2023</sub>
 - [Correlate execution traces with agents and revisions](https://github.com/converge-ai-labs/agent-foundation/pull/1975) <sub>#1975</sub>
 - [Filter finding analyses by root metadata](https://github.com/converge-ai-labs/agent-foundation/pull/1970) <sub>#1970</sub>
@@ -65,7 +66,6 @@ have all been merged; the selection follows submission date, newest first.
 ### [taro](https://github.com/NervJS/taro) <sub>· NervJS</sub>
 
 - [Report actual Audio playback position](https://github.com/NervJS/taro/pull/19708) <sub>#19708</sub>
-- [Preserve zero in media query descriptors](https://github.com/NervJS/taro/pull/19704) <sub>#19704</sub>
 
 [Explore all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJarvis636431+is%3Apublic+-user%3AJarvis636431)
 
