@@ -57,15 +57,12 @@ have all been merged; the selection follows submission date, newest first.
 
 ### [agent-foundation](https://github.com/converge-ai-labs/agent-foundation) <sub>· converge-ai-labs</sub>
 
+- [Filter traces by Agent identity and recorded Skill names](https://github.com/converge-ai-labs/agent-foundation/pull/2277) <sub>#2277</sub>
+- [Scope finding investigations by recorded Skill names](https://github.com/converge-ai-labs/agent-foundation/pull/2276) <sub>#2276</sub>
+- [Scope finding investigations by recorded skill names](https://github.com/converge-ai-labs/agent-foundation/pull/2271) <sub>#2271</sub>
+- [Filter trace queries by recorded skill names](https://github.com/converge-ai-labs/agent-foundation/pull/2267) <sub>#2267</sub>
 - [Export accepted run labels as trace root attributes](https://github.com/converge-ai-labs/agent-foundation/pull/2155) <sub>#2155</sub>
 - [Filter trace queries by recorded agent identity](https://github.com/converge-ai-labs/agent-foundation/pull/2023) <sub>#2023</sub>
-- [Correlate execution traces with agents and revisions](https://github.com/converge-ai-labs/agent-foundation/pull/1975) <sub>#1975</sub>
-- [Filter finding analyses by root metadata](https://github.com/converge-ai-labs/agent-foundation/pull/1970) <sub>#1970</sub>
-- [Correct realtime image capability guidance](https://github.com/converge-ai-labs/agent-foundation/pull/1966) <sub>#1966</sub>
-
-### [taro](https://github.com/NervJS/taro) <sub>· NervJS</sub>
-
-- [Report actual Audio playback position](https://github.com/NervJS/taro/pull/19708) <sub>#19708</sub>
 
 [Explore all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJarvis636431+is%3Apublic+-user%3AJarvis636431)
 
