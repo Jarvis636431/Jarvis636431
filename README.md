@@ -57,12 +57,12 @@ have all been merged; the selection follows submission date, newest first.
 
 ### [agent-foundation](https://github.com/converge-ai-labs/agent-foundation) <sub>· converge-ai-labs</sub>
 
+- [Start Findings analysis from filtered traces](https://github.com/converge-ai-labs/agent-foundation/pull/2449) <sub>#2449</sub>
+- [Pause trace searches for duplicate metadata keys](https://github.com/converge-ai-labs/agent-foundation/pull/2448) <sub>#2448</sub>
 - [Allow trace metadata keys absent from the current page](https://github.com/converge-ai-labs/agent-foundation/pull/2433) <sub>#2433</sub>
 - [Filter traces by Agent identity and recorded Skill names](https://github.com/converge-ai-labs/agent-foundation/pull/2277) <sub>#2277</sub>
 - [Scope finding investigations by recorded Skill names](https://github.com/converge-ai-labs/agent-foundation/pull/2276) <sub>#2276</sub>
 - [Scope finding investigations by recorded skill names](https://github.com/converge-ai-labs/agent-foundation/pull/2271) <sub>#2271</sub>
-- [Filter trace queries by recorded skill names](https://github.com/converge-ai-labs/agent-foundation/pull/2267) <sub>#2267</sub>
-- [Export accepted run labels as trace root attributes](https://github.com/converge-ai-labs/agent-foundation/pull/2155) <sub>#2155</sub>
 
 [Explore all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJarvis636431+is%3Apublic+-user%3AJarvis636431)
 
